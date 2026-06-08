@@ -54,6 +54,11 @@ cd expense-tracker
 https://your-username.github.io/expense-tracker/
 ```
 
+## 📸 Скриншот проекта
+
+<img width="1382" height="912" alt="saves" src="https://github.com/user-attachments/assets/15b176eb-9088-444a-9a10-19291546597b" />
+
+
 ## Структура проекта
 
 ```
